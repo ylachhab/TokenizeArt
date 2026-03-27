@@ -1,0 +1,8 @@
+{
+  "name": "42 TokenizeArt Pablo Picasso",
+  "description": "NFT created for the TokenizeArt 42 project",
+  "image": "ipfs://bafybeidederxhq26bdlgp2hhrgq2xhtfjgt6sh4blhxzq4u54b334hvgwi",
+  "attributes": [
+    { "trait_type": "artist", "value": "ylachhab" }
+  ]
+}

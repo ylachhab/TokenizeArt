@@ -1,0 +1,8 @@
+{
+  "name": "42 TokenizeArt Leonardo da Vinci",
+  "description": "NFT created for the TokenizeArt 42 project",
+  "image": "ipfs://bafybeidhhjtctz3n63hy7y6s2ghtxmpgim66nawnsst5jcv6ni6z3xs2eu",
+  "attributes": [
+    { "trait_type": "artist", "value": "ylachhab" }
+  ]
+}

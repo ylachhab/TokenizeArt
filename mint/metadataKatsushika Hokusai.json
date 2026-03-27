@@ -1,0 +1,8 @@
+{
+  "name": "42 TokenizeArt Katsushika Hokusai",
+  "description": "NFT created for the TokenizeArt 42 project",
+  "image": "ipfs://bafybeie4meemn7oknzn6surc5io57zfquwi3lx5hqrkayz3w4lfa6wocza",
+  "attributes": [
+    { "trait_type": "artist", "value": "ylachhab" }
+  ]
+}

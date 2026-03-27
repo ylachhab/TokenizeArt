@@ -1,0 +1,8 @@
+{
+  "name": "42 TokenizeArt Claude Monet",
+  "description": "NFT created for the TokenizeArt 42 project",
+  "image": "ipfs://bafybeiel4fyplz5oydg7nl4tzn7khvjts6jzaxn6shpq44sra6gu27jh3a",
+  "attributes": [
+    { "trait_type": "artist", "value": "ylachhab" }
+  ]
+}
